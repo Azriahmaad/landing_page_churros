@@ -1,15 +1,13 @@
 document.addEventListener('alpine:init', () => {
     Alpine.data('products', () => ({
       items: [ 
-       { id: 1, name: 'Churros Chocolate Sauce', img: '1.png', price: 20000000 },
-       { id: 2, name: 'Churros Caramel Sauce', img: '2.png', price: 12000000 },
-       { id: 3, name: 'Churros Vanilla Sauce', img: '3.png', price: 38000000 },
-       { id: 4, name: 'Es Pulpul', img: '4.png', price: 18000000 },
+       { id: 1, name: 'Churros Chocolate Sauce', img: '1.png', price: 10000 },
+       { id: 2, name: 'Churros Caramel Sauce', img: '2.png', price: 10000 },
+       { id: 3, name: 'Churros Vanilla Sauce', img: '3.png', price: 10000 },
+       { id: 4, name: 'Es Pulpul', img: '4.png', price: 8000 },
     //    { id: 5, name: 'Iphone 14 Pro', img: '5.jpeg', price: 15000000 },
     ],
     }));
-
-   
     
     Alpine.store('cart', {  //state managment
         items: [],

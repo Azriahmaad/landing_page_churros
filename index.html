@@ -7,7 +7,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Churros Delight & Es Pulpul</title>
 
-
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -115,10 +114,10 @@
   <section class="hero" id="home">
     <div class="mask-container">
       <main class="content">
-        <h1>Churros Hangat,<span> Cocolan Coklat Premium</span></h1>
+        <h1>Churros Renyah<span> dengan Saus Premium Creamy</span></h1>
         <p>
-          Dipadukan dengan Es Pulpul Mango yang segar dan lembut. Nikmati dessert kekinian
-          dengan rasa manis yang bikin nagih!
+          Dipadukan dengan Es Pulpul Mango yang segar dan lembut, dessert combo ini menghadirkan manis hangat dan dingin
+          yang pas. Rasanya ringan, nagih, dan cocok dinikmati kapan pun.
         </p>
 
         <div class="hero-cta">
@@ -139,22 +138,18 @@
         <img src="img/churros2.png" alt="Tentang Kami" />
       </div>
       <div class="content">
-        <h2><span>Tentang</span> Churros Delight</h2>
         <h3>Kenapa Dessert Kami Spesial?</h3>
         <p>
           Churros Delight dibuat dari adonan fresh setiap hari, digoreng hingga renyah di luar dan lembut di dalam.
-          Churros disajikan dengan saus coklat premium yang creamy dan harum, menghadirkan manis hangat yang memanjakan.
-          Kami percaya dessert harus memberi pengalaman, bukan sekadar makanan.
+          Setiap churros disajikan dengan pilihan saus cokelat premium, caramel manis gurih, atau vanilla lembut
+          yang harum dan creamy, menghadirkan sensasi manis hangat yang benar-benar memanjakan setiap gigitan.
+          Kami percaya dessert harus memberi pengalaman istimewa, bukan sekadar makanan biasa.
         </p>
-
         <p>
           Untuk melengkapi churros, kami menghadirkan Es Pulpul Mango—paduan puding lembut berwarna kuning dan segarnya
-          buah
-          mangga. Perpaduan dingin dan manis fruity ini menjadi pasangan sempurna bagi churros hangat, menciptakan
-          dessert
-          combo yang segar, ringan, dan cocok dinikmati kapan saja.
+          buah mangga yang manis alami. Perpaduan dingin, creamy, dan fruity ini menjadi pasangan sempurna bagi churros
+          hangat, menciptakan dessert combo yang segar, ringan, dan begitu menyenangkan dinikmati kapan saja.
         </p>
-
       </div>
     </div>
   </section>
@@ -163,7 +158,8 @@
   <!-- Menu Section start -->
   <section class="products" id="menu" x-data="products">
     <h2><span>Menu</span> Kami</h2>
-    <p>Pilih dessert favorit Anda: churros, combo mangga, atau minuman Pulpul.</p>
+    <p>Pilih dessert favorit Anda: Churros dengan 3 varian saus—Cokelat, Caramel, dan Vanilla—serta minuman segar Es
+      Pulpul Mango.</p>
 
     <div class="row">
       <template x-for="(item, index) in items" x-key="index">
@@ -277,21 +273,13 @@
       </a>
 
       <div class="modal-content">
-        <img :src="`img/products/${$store.modal.item.img}`" :alt="$store.modal.item.name" />
+        <div class="modal-image">
+          <img :src="`img/products/${$store.modal.item.img}`" :alt="$store.modal.item.name" />
+        </div>
 
-        <div class="product-content">
+        <div class="modal-info">
           <h3 x-text="$store.modal.item.name"></h3>
-          <p>
-            Churros hangat dengan tekstur renyah dan cocolan premium,
-            dipadukan dengan kesegaran Es Pulpul Mango.
-          </p>
-
           <div class="product-price" x-text="rupiah($store.modal.item.price)"></div>
-
-          <a href="#" @click.prevent="$store.cart.add($store.modal.item)">
-            <i data-feather="shopping-cart"></i>
-            <span>add to cart</span>
-          </a>
         </div>
       </div>
     </div>
@@ -299,14 +287,14 @@
 
   <!-- END MODAL -->
 
-
   <!-- Feather Icons -->
   <script>
     feather.replace();
   </script>
 
   <!-- My Javascript -->
-  <script src="js/script.js"></script>
+  <script src="js/script.js" async></script>
+
 </body>
 
 </html>
